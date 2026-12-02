@@ -753,6 +753,69 @@ h1 {
 
 
 
+.advantages {
+  width: 100%;
+  background-color: #f7f5ff;
+  padding: 65px 15px 90px;
+}
+
+.advantages .container {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+}
+
+.advantages h2 {
+  color: #29282c;
+  font-size: 28px;
+  line-height: 1.4;
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 80px;
+}
+
+.advantages-list {
+  max-width: 890px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.advantages-box {
+  min-height: 170px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px 40px;
+}
+
+.advantages-top {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 18px;
+}
+
+.advantages-top img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.advantages-top h3 {
+  color: #29282c;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.advantages-box p {
+  color: #89869b;
+  font-size: 12px;
+  line-height: 19px;
+}
+
+
 
 
 
@@ -760,8 +823,61 @@ h1 {
 
 @media (max-width: 500px) {
 
+  .advantages {
+    padding: 25px 12px 40px;
+  }
+
+  .advantages h2 {
+    font-size: 17px;
+    line-height: 1.5;
+    text-align: left;
+    margin: 0 0 25px;
+  }
+
+  .advantages-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .advantages-box {
+    width: 100%;
+    min-height: 135px;
+    padding: 17px 22px;
+    border-radius: 14px;
+  }
+
+  .advantages-top {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 13px;
+  }
+
+  .advantages-top img {
+    width: 32px;
+    height: 35px;
+  }
+
+  .advantages-top h3 {
+    font-size: 12px;
+    line-height: 17px;
+  }
+
+  .advantages-box p {
+    font-size: 9px;
+    line-height: 16px;
+  }
+
+}
 
 
+
+
+
+
+
+@media (max-width: 500px) {
   .head {
     min-height: 53px;
     display: flex;
