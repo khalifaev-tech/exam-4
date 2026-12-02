@@ -363,6 +363,167 @@ h1 {
 }
 
 
+
+
+
+.harmony {
+  width: 100%;
+  background-color: #f7f5ff;
+  padding: 35px 15px;
+  overflow: hidden;
+}
+
+.harmony .container {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+}
+
+.harmony-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.harmony-info {
+  width: 52%;
+}
+
+.harmony-info h2 {
+  color: #29282c;
+  font-size: 25px;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.harmony-desc {
+  color: #777386;
+  font-size: 12px;
+  line-height: 20px;
+  margin-bottom: 28px;
+}
+
+.harmony-items {
+  display: flex;
+  gap: 35px;
+  margin-bottom: 25px;
+}
+
+.harmony-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.harmony-item img {
+  width: 30px;
+  height: 35px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.harmony-item p {
+  color: #29282c;
+  font-size: 10px;
+  line-height: 16px;
+}
+
+.harmony-bottom {
+  color: #777386;
+  font-size: 11px;
+  line-height: 19px;
+}
+
+.harmony-image {
+  width: 48%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.harmony-image img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+
+
+@media (max-width: 500px) {
+
+  .harmony {
+    padding: 45px 18px 35px;
+  }
+
+  .harmony-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .harmony-info {
+    width: 100%;
+  }
+
+  .harmony-info h2 {
+    font-size: 23px;
+    line-height: 1.6;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .harmony-desc {
+    font-size: 16px;
+    line-height: 27px;
+    text-align: center;
+    margin-bottom: 55px;
+  }
+
+  .harmony-items {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 0;
+    padding: 0 25px;
+  }
+
+  .harmony-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .harmony-item img {
+    width: 52px;
+    height: 55px;
+  }
+
+  .harmony-item p {
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: bold;
+  }
+
+  .harmony-image {
+    width: 100%;
+    margin-top: 45px;
+  }
+
+  .harmony-image img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .harmony-bottom {
+    display: none;
+  }
+
+}
+
+
 @media (max-width: 500px) {
 
 
